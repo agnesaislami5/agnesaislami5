@@ -29,4 +29,4 @@ I enjoy working on practical engineering projects that combine hardware and soft
 ## Connect with Me
 
 - https://www.linkedin.com/in/agnesa-islami-864b8132a/ 
-- https://orcid.org/my-orcid?orcid=0009-0007-2970-7981 
+- https://orcid.org/0009-0007-2970-7981
