@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Agnesa Islami 👋
 
-<!--
-**agnesaislami5/agnesaislami5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mechatronics Engineering graduate interested in robotics, embedded systems, electronics, automation, and machine learning.
 
-Here are some ideas to get you started:
+I enjoy working on practical engineering projects that combine hardware and software, exploring how different technologies can be integrated to solve engineering problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Interests
+
+- Robotics and Automation
+- Embedded Systems
+- Electronics and Sensors
+- Artificial Intelligence and Machine Learning
+- CAD/CAM Design
+
+## Technical Skills
+
+- **Programming:** Python, Arduino, C
+- **Electronics:** Basic circuit design, sensors, microcontrollers
+- **Design Tools:** Autodesk Inventor, Inventor CAM, KiCad
+- **Machine Learning:** Scikit-learn, Linear Regression, MLP Regression
+
+## Projects
+
+- Robot Forward Kinematics using Machine Learning
+- IoT Anomaly Detection
+- Smart Parking System
+- Obstacle Avoiding Robot
+
+## Connect with Me
+
+https://www.linkedin.com/in/agnesa-islami-864b8132a/ 
+https://orcid.org/my-orcid?orcid=0009-0007-2970-7981 
+
+- [LinkedIn](YOUR_LINKEDIN_URL)
+- [ORCID](YOUR_ORCID_URL)
